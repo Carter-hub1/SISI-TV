@@ -1,0 +1,6 @@
+{
+  "versionCode": 80,
+  "versionName": "0.19.32",
+  "apk": "https://raw.githubusercontent.com/Carter-hub1/SISI-TV/main/SISI-TV.apk",
+  "notes": "Subtitles are now on for every film and episode (switch in Settings or the Subtitles menu); a clear message says why when none are found"
+}

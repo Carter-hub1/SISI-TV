@@ -1,6 +1,6 @@
 {
-  "versionCode": 82,
-  "versionName": "0.19.34",
+  "versionCode": 83,
+  "versionName": "0.19.35",
   "apk": "https://raw.githubusercontent.com/Carter-hub1/SISI-TV/main/SISI-TV.apk",
-  "notes": "Streaming services now show their logos; the SISI TV banner and icon now show on older Fire TV sticks"
+  "notes": "Streaming service logos now fill their tiles"
 }
